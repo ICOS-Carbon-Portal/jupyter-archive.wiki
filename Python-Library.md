@@ -4,4 +4,6 @@ The library provides a simplified way to use the ICOS data stored at the Carbon 
 The core of the library consist for the time beeing of three important modules:
 - An interface to run arbitrary sparql queries against the sparql endpoint of the dataportal.
 - A class to extract the data (based on the persistent identifier) of a digital object in the data portal, returning a pandas dataframe and corresponding meta data for the data object
-- 
+- A class to explore existing ICOS stations and the corresponding data objects.
+
+Each part of the library has a webpage with explanations and examples.
